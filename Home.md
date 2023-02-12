@@ -53,7 +53,9 @@ Resultado a partir de:
 Fornece    : ipa-server-dns = 4.10.0-8.0.1.el9_1
 </pre>
 
-```bash # dnf install ipa-server-dns ipa-server```
+```bash 
+# dnf install ipa-server-dns ipa-server
+```
 
 ```console
 foo@bar:~$ whoami
