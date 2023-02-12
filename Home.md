@@ -1,11 +1,11 @@
 # Instalação do FreeIPA no Oracle Linux 9
 
 ## Instalação dos pacotes necessário
-<pre>
+```console
 # dnf update
-</pre>
+```
 
-```bash
+```console
 # dnf provides ipa-server
 Última verificação de expiração de metadados: 0:43:56 atrás em dom 12 fev 2023 17:51:43.
 ipa-server-4.9.8-7.0.1.el9_0.x86_64 : The IPA authentication server
