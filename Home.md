@@ -1,9 +1,9 @@
 # Instalação do FreeIPA no Oracle Linux 9
 
 ## Instalação dos pacotes necessário
-<pre>
+<code bash>
 # dnf update
-</pre>
+</code>
 
 <pre>
 # dnf provides ipa-server
