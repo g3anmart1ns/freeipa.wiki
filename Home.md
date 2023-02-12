@@ -29,7 +29,7 @@ Resultado a partir de:
 Fornece    : ipa-server = 4.10.0-8.0.1.el9_1
 </pre>
 
-<pre>
+```console
 # dnf provides ipa-server-dns
 Última verificação de expiração de metadados: 0:44:59 atrás em dom 12 fev 2023 17:51:43.
 ipa-server-dns-4.9.8-7.0.1.el9_0.noarch : IPA integrated DNS server with support for automatic DNSSEC signing
@@ -51,7 +51,7 @@ ipa-server-dns-4.10.0-8.0.1.el9_1.noarch : IPA integrated DNS server with suppor
 Repositório: ol9_appstream
 Resultado a partir de:
 Fornece    : ipa-server-dns = 4.10.0-8.0.1.el9_1
-</pre>
+```
 
 ```console 
 # dnf install ipa-server-dns ipa-server
