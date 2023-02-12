@@ -1,9 +1,9 @@
 # Instalação do FreeIPA no Oracle Linux 9
 
 ## Instalação dos pacotes necessário
-<code bash>
+<pre>
 # dnf update
-</code>
+</pre>
 
 <pre>
 # dnf provides ipa-server
@@ -54,3 +54,8 @@ Fornece    : ipa-server-dns = 4.10.0-8.0.1.el9_1
 </pre>
 
 `# dnf install ipa-server-dns ipa-server`
+
+```console
+foo@bar:~$ whoami
+foo
+```
