@@ -63,10 +63,11 @@ Fornece    : ipa-server-dns = 4.10.0-8.0.1.el9_1
 ```
 
 ```console 
-# nmcli con mod eth0 ipv4.method manual ipv4.addresses 203.0.113.250/24 ipv4.gateway 203.0.113.1
-# nmcli con mod eth0 ipv6.method manual ipv6.addresses 2001:db8:a:fff::af/64 ipv6.gateway 2001:db8:a:fff::1
-# nmcli con mod eth0 ipv4.dns "203.0.113.250"
-# nmcli con mod eth0 ipv6.dns "2001:db8:a:fff::af"
+# hostnamectl set-hostname ipa-01.example.com
+# nmcli con mod eth0 ipv4.method manual ipv4.addresses 172.20.100.250/24 ipv4.gateway 172.20.100.1
+# nmcli con mod eth0 ipv6.method manual ipv6.addresses fd00:a1b2:c2d3:afff::af/64 ipv6.gateway fd00:a1b2:c2d3:afff::1
+# nmcli con mod eth0 ipv4.dns "172.20.100.250"
+# nmcli con mod eth0 ipv6.dns "fd00:a1b2:c2d3:afff::af"
 # nmcli connection down eth0 ; sudo nmcli c up eth0
 ```
 
