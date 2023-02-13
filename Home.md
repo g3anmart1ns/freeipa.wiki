@@ -73,12 +73,12 @@ Fornece    : ipa-server-dns = 4.10.0-8.0.1.el9_1
 
 ```console 
 # echo -e "$(hostname -I | cut -f1 -d' ')\t$(hostname -f)\t$(hostname -s)" | tee -a /etc/hosts
-203.0.113.250   ipa-01.example.com      ipa-01
+172.20.100.250  ipa-01.example.com      ipa-01
 ```
 
 ```console 
 # echo -e "$(hostname -I | cut -f2 -d' ')\t$(hostname -f)\t$(hostname -s)" | tee -a /etc/hosts
-2001:db8:a:fff::af      ipa-01.example.com      ipa-01
+fd00:a1b2:c2d3:afff::af ipa-01.example.com      ipa-01
 ```
 
 ## Instalando FreeIPA
