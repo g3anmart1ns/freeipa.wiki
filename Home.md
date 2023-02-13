@@ -136,13 +136,14 @@ IPA admin password:
 Password (confirm):
 
 Checking DNS domain example.com., please wait ...
-DNS check for domain example.com. failed: The DNS operation timed out after 45.2098650932312 seconds.
-Invalid IP address 203.0.113.250 for ipa-01.example.com: cannot use IANA reserved IP address 203.0.113.250
+DNS check for domain example.com. failed: The DNS operation timed out after 45.21018958091736 seconds.
 Do you want to configure DNS forwarders? [yes]: no
 No DNS forwarders configured
 Do you want to search for missing reverse zones? [yes]:
-Checking DNS domain f.f.f.0.a.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa., please wait ...
-Reverse zone f.f.f.0.a.0.0.0.8.b.d.0.1.0.0.2.ip6.arpa. for IP address 2001:db8:a:fff::af already exists
+Checking DNS domain 100.20.172.in-addr.arpa., please wait ...
+Reverse zone 100.20.172.in-addr.arpa. for IP address 172.20.100.250 already exists
+Checking DNS domain f.f.f.a.3.d.2.c.2.b.1.a.0.0.d.f.ip6.arpa., please wait ...
+Reverse zone f.f.f.a.3.d.2.c.2.b.1.a.0.0.d.f.ip6.arpa. for IP address fd00:a1b2:c2d3:afff::af already exists
 Trust is configured but no NetBIOS domain name found, setting it now.
 Enter the NetBIOS name for the IPA domain.
 Only up to 15 uppercase ASCII letters, digits and dashes are allowed.
@@ -157,7 +158,7 @@ Enter a NTP source pool address, or press Enter to skip: pool.ntp.br
 
 The IPA Master Server will be configured with:
 Hostname:       ipa-01.example.com
-IP address(es): 2001:db8:a:fff::af
+IP address(es): 172.20.100.250, fd00:a1b2:c2d3:afff::af
 Domain name:    example.com
 Realm name:     EXAMPLE.COM
 
@@ -345,7 +346,6 @@ Restarting the KDC
 dnssec-validation yes
 Configuring DNS (named)
   [1/12]: generating rndc key file
-WARNING: Your system is running out of entropy, you may experience long delays
   [2/12]: adding DNS container
   [3/12]: setting up our zone
   [4/12]: setting up our own record
@@ -409,7 +409,7 @@ Configured /etc/ssh/ssh_config
 Configured /etc/ssh/sshd_config.d/04-ipa.conf
 Configuring example.com as NIS domain.
 Client configuration complete.
-Could not remove /tmp/tmpuf6ez4qv.ipabkp
+Could not remove /tmp/tmpwfkw5p_x.ipabkp
 The ipa-client-install command was successful
 
 ==============================================================================
