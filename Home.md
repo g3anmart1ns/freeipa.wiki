@@ -435,3 +435,48 @@ These files are required to create replicas. The password for these
 files is the Directory Manager password
 The ipa-server-install command was successful
 ```
+
+## Status pós-instalação
+```console
+# kinit admin
+Password for admin@EXAMPLE.COM:
+```
+
+```console
+# ipactl status
+Directory Service: RUNNING
+krb5kdc Service: RUNNING
+kadmin Service: RUNNING
+named Service: RUNNING
+httpd Service: RUNNING
+ipa-custodia Service: RUNNING
+pki-tomcatd Service: RUNNING
+ipa-otpd Service: RUNNING
+ipa-dnskeysyncd Service: RUNNING
+ipa: INFO: The ipactl command was successful
+```
+```console
+`# ipa config-show
+  Maximum username length: 32
+  Maximum hostname length: 64
+  Home directory base: /home
+  Default shell: /bin/sh
+  Default users group: ipausers
+  Default e-mail domain: example.com
+  Search time limit: 2
+  Search size limit: 100
+  User search fields: uid,givenname,sn,telephonenumber,ou,title
+  Group search fields: cn,description
+  Enable migration mode: False
+  Certificate Subject base: O=EXAMPLE.COM
+  Password Expiration Notification (days): 4
+  Password plugin features: AllowNThash, KDC:Disable Last Success
+  SELinux user map order: guest_u:s0$xguest_u:s0$user_u:s0$staff_u:s0-s0:c0.c1023$sysadm_u:s0-s0:c0.c1023$unconfined_u:s0-s0:c0.c1023
+  Default SELinux user: unconfined_u:s0-s0:c0.c1023
+  Default PAC types: MS-PAC, nfs:NONE
+  IPA masters: ipa-01.example.com
+  IPA master capable of PKINIT: ipa-01.example.com
+  IPA CA servers: ipa-01.example.com
+  IPA CA renewal master: ipa-01.example.com
+  IPA DNS servers: ipa-01.example.com
+```
