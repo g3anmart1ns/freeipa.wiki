@@ -82,7 +82,7 @@ fd00:a1b2:c2d3:afff::af ipa-01.example.com      ipa-01
 ```
 
 ## Instalando FreeIPA
-```console 
+```bash 
 # ipa-server-install
 
 The log file for this installation can be found in /var/log/ipaserver-install.log
