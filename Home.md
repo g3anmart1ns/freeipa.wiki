@@ -456,7 +456,7 @@ ipa-otpd Service: RUNNING
 ipa-dnskeysyncd Service: RUNNING
 ipa: INFO: The ipactl command was successful
 ```
-```console
+```bash
 `# ipa config-show
   Maximum username length: 32
   Maximum hostname length: 64
